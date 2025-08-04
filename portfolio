@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eslam Mohamed | Cybersecurity Engineer</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background-color: #002244;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+      background: white;
+    }
+    h1, h2 {
+      color: #002244;
+    }
+    .section {
+      margin-bottom: 40px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    .skills, .certs {
+      columns: 2;
+    }
+    .contact a {
+      color: #002244;
+      text-decoration: none;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #002244;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+    footer {
+      text-align: center;
+      background: #ddd;
+      padding: 20px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Eslam Mohamed</h1>
+  <p>Cybersecurity Engineer | Smart Building Consultant | Network Specialist</p>
+</header>
+
+<div class="container">
+
+  <div class="section">
+    <h2>About Me</h2>
+    <p>
+      I am a Communications and Electronics Engineering graduate with a strong foundation in cybersecurity, telecom, and smart automation systems.
+      With experience across Egypt's leading telecom, automation, and training institutions, I bring a rare blend of technical skill, client-focused consulting,
+      and real-world implementation expertise. Currently training in Blue Team cybersecurity at NTI, I’m eager to bridge cybersecurity and engineering
+      to deliver secure and innovative solutions.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>Experience</h2>
+    <ul>
+      <li><strong>Cybersecurity Blue Team Trainee</strong> – NTI (2025–Present)</li>
+      <li><strong>Senior Technical Sales Engineer</strong> – HDL Automation (2024–2025)</li>
+      <li><strong>Transmission Engineer</strong> – Telecom Egypt (2023–2024)</li>
+      <li><strong>Real Estate Professional</strong> – Property Advisor to Team Leader (2018–2023)</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Graduation Project</h2>
+    <p>
+      <strong>Accident Assessment System for Saving Lives</strong>: IoT-based system using Raspberry Pi, GPS, GSM, crash detection, and real-time alert system
+      integrated with a Kotlin mobile app and Firebase cloud platform. Received A+ for innovation.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>Certifications</h2>
+    <div class="certs">
+      <ul>
+        <li>CCNA – Cisco</li>
+        <li>HCIA Security – Huawei</li>
+        <li>FCF – Fortinet</li>
+        <li>Red Teaming – Cisco</li>
+        <li>NIS – Network Infrastructure & Security</li>
+        <li>IBM Cybersecurity (Fundamentals, Offense, Defense)</li>
+        <li>KNX Certified</li>
+        <li>DALI Lighting Control</li>
+        <li>LDC – Leadership Certification</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Technical & Business Skills</h2>
+    <div class="skills">
+      <ul>
+        <li>Blue Team Security & Threat Detection</li>
+        <li>Linux & Windows Hardening</li>
+        <li>Network Protocols & Configuration (SDH, DWDM)</li>
+        <li>Smart Building Systems (KNX, GRMS, DALI)</li>
+        <li>Cloud Security & Virtualization</li>
+        <li>IoT & Embedded Systems</li>
+        <li>Client Consulting & Technical Sales</li>
+        <li>CRM & Pipeline Management</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section contact">
+    <h2>Contact</h2>
+    <p><strong>Email:</strong> <a href="mailto:eslammohamed10@outlook.com">eslammohamed10@outlook.com</a></p>
+    <p><strong>Phone:</strong> 01144197688</p>
+    <p><strong>Location:</strong> New Cairo, Fifth Settlement</p>
+    <a class="btn" href="#">Download My CV (PDF)</a>
+  </div>
+
+</div>
+
+<footer>
+  &copy; 2025 Eslam Mohamed | Portfolio created with OpenAI & GitHub Pages
+</footer>
+
+</body>
+</html>
